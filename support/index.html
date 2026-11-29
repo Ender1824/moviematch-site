@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Support · MovieMatch</title>
 <meta name="description" content="Help with MovieMatch: connecting Plex or Jellyfin, watching away from home, and group screenings with SharePlay.">
-<meta name="theme-color" content="#0a0608">
+<meta name="theme-color" content="#0a0a0d">
 <link rel="icon" href="../icon.png">
 <link rel="stylesheet" href="../style.css">
 </head>
@@ -17,7 +17,9 @@
 
   <h2>Getting started</h2>
   <details open><summary>How does MovieMatch work?</summary>
-    <p>Everyone in the screening swipes the same lineup of movies from your library. Tap <strong>I'm in</strong> or <strong>Skip</strong>. When every person says I'm in to the same movie, it's a match, and that's tonight's film.</p></details>
+    <p>Everyone in the screening sees the same lineup of movies from your library, one big poster at a time. Swipe up (or tap <strong>I'm in</strong>) if you'd watch it, down (or <strong>Pass</strong>) if not. Changed your mind? Tap the poster on the left to go back. When every person is in on the same movie, it's a match: you get a movie ticket, and when the lineup ends you'll see tonight's picks.</p></details>
+  <details><summary>Unlimited lineups</summary>
+    <p>In the lineup settings, turn on <strong>Unlimited</strong> and the movies keep coming until you find one. Each round is a fresh pick from your library, favoring movies you haven't watched, well-rated ones and new arrivals, and skipping ones you saw recently.</p></details>
   <details><summary>Connect Plex</summary>
     <p>Open Settings → <strong>Sign in with Plex</strong>, approve in the browser, then pick your server. You can also enter a server address and token by hand under "Manual setup".</p></details>
   <details><summary>Connect Jellyfin</summary>
@@ -30,19 +32,21 @@
     <p>MovieMatch talks to your own media server, so the server must be reachable from outside your home. For Plex, turn on <strong>Remote Access</strong> in your server's settings. MovieMatch automatically switches between your server's home and remote addresses. For Jellyfin, use an address that works outside your network, such as a reverse proxy or VPN.</p></details>
 
   <h2>Group screenings</h2>
-  <details><summary>Swipe with friends</summary>
-    <p>Start a FaceTime call, choose <strong>SharePlay</strong> as the session type, then tap Start the show. Everyone on the call who has MovieMatch can join from the SharePlay banner.</p></details>
-  <details><summary>Play the match</summary>
-    <p>Open the match and tap <strong>Play on Plex</strong> or <strong>Play on Jellyfin</strong> to open the movie on your server.</p></details>
+  <details><summary>Pick with friends in the same room</summary>
+    <p>Under Who's watching, choose <strong>Friends nearby</strong> and tap Start the show. Friends choose <strong>Join a screening nearby</strong>. Phones connect over Wi-Fi and Bluetooth; nobody needs an account, and everyone sees the real posters even if they aren't on your server.</p></details>
+  <details><summary>Pick with friends on FaceTime</summary>
+    <p>Start a FaceTime call, choose <strong>SharePlay</strong> under Who's watching, then tap Start the show. Everyone on the call who has MovieMatch can join from the SharePlay banner.</p></details>
+  <details><summary>Watch the match</summary>
+    <p>On the match, tap <strong>Open in Plex</strong> or <strong>Open in Jellyfin</strong> to open the movie on your server. Tap <strong>Get your ticket</strong> to save or share your movie ticket.</p></details>
 
   <h2>Your data</h2>
   <details><summary>How do I delete my data?</summary>
-    <p>Disconnect your server in Settings, swipe to delete past screenings, or delete the app to remove everything. See the <a href="../privacy/">Privacy Policy</a>.</p></details>
+    <p>Disconnect your server in Settings, swipe left on a past screening to delete it, or delete the app to remove everything. See the <a href="../privacy/">Privacy Policy</a>.</p></details>
 
   <h2>Still stuck?</h2>
   <p>Email <a href="mailto:universe@kportal.net?subject=MovieMatch%20support">universe@kportal.net</a> and describe what happened, including your iPhone model and iOS version. Please don't include your server address, password or token.</p>
   <a class="btn primary" style="text-align:center" href="mailto:universe@kportal.net?subject=MovieMatch%20support">Email support</a>
 </main>
-<footer>MovieMatch · Lights, Couch, Action<br><a href="../">Home</a><a href="../privacy/">Privacy</a></footer>
+<footer>MovieMatch · Pick tonight's movie together<br><a href="../">Home</a><a href="../privacy/">Privacy</a></footer>
 </body>
 </html>
