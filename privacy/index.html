@@ -13,7 +13,7 @@
 <main class="doc">
   <nav class="top"><a href="../">← MovieMatch</a></nav>
   <h1>Privacy Policy</h1>
-  <p class="updated">Effective November 26, 2026</p>
+  <p class="updated">Effective December 2, 2026</p>
 
   <p><strong>The short version:</strong> MovieMatch has no accounts, no ads, no analytics and no tracking. We don't run servers that receive your data. Everything the app knows stays on your iPhone, on your own Plex or Jellyfin server, and with the friends you invite.</p>
 
@@ -21,7 +21,8 @@
   <ul>
     <li>The name and emoji you choose for screenings.</li>
     <li>Your lineup filters (genres, moods, decades, runtime, rating).</li>
-    <li>Past screenings: the picks your group matched on, whether you watched them, and the star ratings you entered.</li>
+    <li>Past screenings: who was there and the picks your group matched on, with their tickets. Posters a host shared with you for those picks are kept so they still show.</li>
+    <li>Which movies were shown in recent screenings (for two weeks), so new lineups don't repeat them.</li>
     <li>Your media server's address and access token. The token is kept in the iOS Keychain and is never shown, logged or shared.</li>
   </ul>
   <p>Deleting the app deletes all of this. You can also disconnect a server in Settings, or delete individual past screenings.</p>
@@ -29,7 +30,8 @@
   <h2>Who the app talks to</h2>
   <ul>
     <li><strong>Plex (plex.tv)</strong>, only if you choose "Sign in with Plex", to sign you in and find your servers. This is covered by <a href="https://www.plex.tv/about/privacy-legal/">Plex's privacy policy</a>.</li>
-    <li><strong>Your own Plex or Jellyfin server</strong>, to read your movie library, posters and "watched" status.</li>
+    <li><strong>Your own Plex or Jellyfin server</strong>, to read your movie library and posters. <strong>Smart picks</strong> also use your watch history, your own ratings (or Jellyfin favorites) and when each movie was added. That information is read from your server and used only on your iPhone to choose lineups; it isn't sent anywhere else.</li>
+    <li><strong>Friends nearby</strong>, when you start or join a screening with people in the same room. Phones connect directly to each other over Wi-Fi and Bluetooth (Apple's MultipeerConnectivity), encrypted, without going through us or any server. The host's phone shares the lineup (titles, years, runtimes, genres, ratings and descriptions) and the poster images with guests. Your server's address and token are never shared. Everyone shares their name, emoji and votes with the others in the screening.</li>
     <li><strong>Apple SharePlay</strong>, when you start a group screening on a FaceTime call. Your name, emoji, votes and the lineup's movie details are shared with the people on that call, through Apple. This is covered by <a href="https://www.apple.com/legal/privacy/">Apple's privacy policy</a>.</li>
     <li><strong>YouTube</strong>, only when you tap "Find trailer", which opens a YouTube search for the movie.</li>
   </ul>
@@ -49,6 +51,6 @@
   <h2>Contact</h2>
   <p>Questions about privacy? Email <a href="mailto:universe@kportal.net?subject=MovieMatch%20privacy">universe@kportal.net</a>, or see <a href="../support/">Support</a>.</p>
 </main>
-<footer>MovieMatch · Lights, Couch, Action<br><a href="../">Home</a><a href="../support/">Support</a></footer>
+<footer>MovieMatch · Lights, Couch, Action<br>Plex and Jellyfin are trademarks of their respective owners. MovieMatch isn't affiliated with either.<br><a href="../">Home</a><a href="../support/">Support</a></footer>
 </body>
 </html>
