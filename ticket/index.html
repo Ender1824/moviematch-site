@@ -1,0 +1,166 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Your ticket · MovieMatch</title>
+<meta name="description" content="Your MovieMatch ticket. Lights, Couch, Action.">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; style-src 'unsafe-inline'; script-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="no-referrer">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="MovieMatch">
+<meta property="og:title" content="Your MovieMatch ticket">
+<meta property="og:description" content="Lights, Couch, Action. Pick tonight's movie together.">
+<meta property="og:image" content="https://moviematch.kportal.net/og.png">
+<meta name="theme-color" content="#0a0a0d">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="icon" href="icon.png">
+<style>
+:root{--accent:#ff455c;--text:#f2f2f5;--muted:#a3a3ad;--ink:#0a0a0d;--paper:#faf2e0;--paper-ink:#29140f;--velvet:#8c0f1f;--line:rgba(255,255,255,.12)}
+*{box-sizing:border-box}
+html,body{margin:0;min-height:100%;background:var(--ink);color:var(--text);
+  font:17px/1.5 -apple-system,BlinkMacSystemFont,"SF Pro Text","Helvetica Neue",sans-serif;-webkit-font-smoothing:antialiased}
+body{min-height:100vh;display:flex;flex-direction:column;align-items:center;padding:28px 16px 40px;overflow-x:hidden;
+  background:radial-gradient(ellipse 80% 40% at 50% 0%,rgba(255,69,92,.30),transparent 70%),
+             radial-gradient(ellipse 60% 30% at 50% 100%,rgba(140,15,31,.35),transparent 70%),var(--ink)}
+main{width:100%;max-width:440px;text-align:center}
+/* Marquee with bulbs */
+.marquee{position:relative;margin:0 auto 34px;padding:24px 20px 22px;border-radius:18px;
+  background:linear-gradient(#1d0b10,#120609);border:2px solid #3a1219;box-shadow:0 10px 40px rgba(0,0,0,.6),inset 0 0 30px rgba(255,69,92,.12)}
+.bulbs{position:absolute;inset:5px;border-radius:14px;pointer-events:none;border:4px dotted #ffd27a;
+  filter:drop-shadow(0 0 4px rgba(255,200,110,.8));animation:twinkle 1.2s steps(2) infinite}
+@keyframes twinkle{50%{opacity:.45}}
+.marquee .house{font:800 13px/1 -apple-system,sans-serif;letter-spacing:.32em;color:#ffcf73;margin:6px 0 10px;padding-left:.32em}
+.marquee h1{font:800 clamp(28px,8vw,38px)/1.1 -apple-system,"SF Pro Display",sans-serif;margin:0;letter-spacing:-.01em}
+.marquee h1 .name{color:var(--accent)}
+.marquee p{margin:8px 0 2px;color:var(--muted);font-size:15px}
+/* The torn ticket */
+.ticket{position:relative;margin:0 auto;max-width:360px;background:var(--paper);color:var(--paper-ink);text-align:left;
+  border-radius:18px 18px 0 0;padding:20px 22px 30px;box-shadow:0 18px 50px rgba(0,0,0,.55);
+  animation:drop .9s cubic-bezier(.2,1.3,.4,1) both}
+.ticket::after{content:"";position:absolute;left:0;right:0;bottom:-11px;height:12px;background:var(--paper);
+  -webkit-mask:conic-gradient(from -45deg at bottom,#0000,#000 1deg 89deg,#0000 90deg) 50%/14px 100%;
+          mask:conic-gradient(from -45deg at bottom,#0000,#000 1deg 89deg,#0000 90deg) 50%/14px 100%}
+@keyframes drop{from{transform:translateY(-40px) rotate(-4deg);opacity:0}to{transform:none;opacity:1}}
+.row{display:flex;justify-content:space-between;align-items:center;gap:10px}
+.house2{font:800 11px/1 -apple-system,sans-serif;letter-spacing:.22em;color:var(--velvet)}
+.admit{font:900 11px/1 -apple-system,sans-serif;letter-spacing:.2em;background:var(--velvet);color:var(--paper);padding:5px 9px;border-radius:99px}
+.movie{font:800 30px/1.1 -apple-system,"SF Pro Display",sans-serif;margin:18px 0 4px;letter-spacing:-.01em;overflow-wrap:anywhere}
+.meta{font-weight:600;font-size:14px;opacity:.65;margin:0 0 16px}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:12px 16px}
+.f b{display:block;font:800 10.5px/1.2 -apple-system,sans-serif;letter-spacing:.16em;color:var(--velvet);opacity:.85}
+.f span{font-weight:700;font-size:16px}
+.torn{position:absolute;right:16px;bottom:8px;font:600 11px/1 ui-monospace,Menlo,monospace;opacity:.45}
+.welcome{margin:34px auto 0;max-width:30em;color:var(--muted)}
+.welcome strong{color:var(--text)}
+.when{display:inline-block;margin:18px 0 0;padding:8px 16px;border-radius:99px;border:1px solid var(--line);background:rgba(255,255,255,.06);font-weight:600;color:var(--text)}
+.rules{list-style:none;padding:0;margin:22px auto 0;max-width:22em;text-align:left;color:var(--muted)}
+.rules li{margin:8px 0;padding-left:30px;position:relative}
+.rules li::before{content:attr(data-i);position:absolute;left:0}
+.btn{display:block;margin:28px auto 0;max-width:360px;padding:15px 20px;border-radius:99px;background:var(--accent);color:#fff;font-weight:600;text-decoration:none}
+.btn:focus-visible{outline:3px solid #fff;outline-offset:3px}
+.slogan{color:var(--accent);font-weight:700;margin:30px 0 0}
+footer{margin-top:22px;font-size:13px;color:#77777f;max-width:30em}
+footer a{color:#a3a3ad}
+[hidden]{display:none!important}
+@media (prefers-reduced-motion:reduce){.bulbs,.ticket{animation:none}}
+</style>
+</head>
+<body>
+<main>
+  <section class="marquee" aria-live="polite">
+    <div class="bulbs" aria-hidden="true"></div>
+    <div class="house">NOW SHOWING</div>
+    <h1 id="hello">Welcome to the show</h1>
+    <p id="sub">Rip your ticket in MovieMatch and it lands here.</p>
+  </section>
+
+  <article class="ticket" id="ticket" hidden aria-label="Your ticket">
+    <div class="row"><span class="house2">MOVIEMATCH CINEMA</span><span class="admit">ADMIT ONE</span></div>
+    <div class="movie" id="movie"></div>
+    <p class="meta" id="meta"></p>
+    <div class="grid">
+      <div class="f"><b>NAME</b><span id="name"></span></div>
+      <div class="f"><b>SEAT</b><span id="seat"></span></div>
+      <div class="f"><b>SHOWTIME</b><span id="time"></span></div>
+      <div class="f"><b>SCREENING</b><span id="code"></span></div>
+    </div>
+    <span class="torn" id="no"></span>
+  </article>
+
+  <div id="extra" hidden>
+    <span class="when" id="when"></span>
+    <ul class="rules">
+      <li data-i="📱">Phones on silent. Yes, yours too.</li>
+      <li data-i="🍿">Snacks within arm's reach before the lights go down.</li>
+      <li data-i="🛋️">Everyone said yes, so nobody gets to complain.</li>
+    </ul>
+  </div>
+
+  <a class="btn" id="get" href="https://moviematch.kportal.net/">Get MovieMatch</a>
+  <p class="slogan">Lights, Couch, Action</p>
+  <footer>
+    Your ticket details stay in this page's link on your device. They aren't sent to our server.
+    <br><a href="https://moviematch.kportal.net/">MovieMatch</a> · <a href="https://moviematch.kportal.net/privacy/">Privacy</a>
+  </footer>
+</main>
+<script>
+(function () {
+  "use strict";
+  // The app puts the ticket after "#t=" as base64url JSON: {v,n,m,y,r,c,d,s,k}.
+  // The #fragment never leaves the browser. Everything is shown with textContent only.
+  function read() {
+    var m = /(?:^|[#&])t=([A-Za-z0-9_-]{1,4000})/.exec(location.hash);
+    if (!m) return null;
+    try {
+      var b = m[1].replace(/-/g, "+").replace(/_/g, "/");
+      while (b.length % 4) b += "=";
+      var bytes = Uint8Array.from(atob(b), function (c) { return c.charCodeAt(0); });
+      var t = JSON.parse(new TextDecoder().decode(bytes));
+      return t && typeof t === "object" && typeof t.m === "string" ? t : null;
+    } catch (e) { return null; }
+  }
+  function str(v, max) { return typeof v === "string" ? v.slice(0, max) : ""; }
+  function num(v) { return typeof v === "number" && isFinite(v) ? Math.round(v) : null; }
+  function set(id, text) { document.getElementById(id).textContent = text; }
+
+  window.addEventListener("hashchange", function () { location.reload(); });
+  var t = read();
+  if (!t) return;
+  var name = str(t.n, 40) || "Guest", movie = str(t.m, 120), seat = str(t.s, 6), code = str(t.k, 8);
+  var year = num(t.y), mins = num(t.r), rating = str(t.c, 12);
+  var when = new Date(str(t.d, 40));
+  var hasDate = !isNaN(when.getTime());
+
+  var first = name.split(/\s+/)[0];
+  var hello = document.getElementById("hello");
+  hello.textContent = "Welcome to the show, ";
+  var span = document.createElement("span");
+  span.className = "name"; span.textContent = first + "!";
+  hello.appendChild(span);
+  set("sub", seat ? "Your seat " + seat + " is waiting. The feature presentation is about to begin." : "The feature presentation is about to begin.");
+
+  set("movie", movie);
+  var runtime = mins ? (mins >= 60 ? Math.floor(mins / 60) + "h " + (mins % 60) + "m" : mins + "m") : "";
+  set("meta", [year, runtime, rating].filter(Boolean).join(" · "));
+  set("name", name);
+  set("seat", seat || "—");
+  set("time", hasDate ? when.toLocaleString([], { weekday: "short", month: "short", day: "numeric", hour: "numeric", minute: "2-digit" }) : "Tonight");
+  set("code", code || "SOLO");
+  set("no", "No. " + (seat || "--") + "-" + (code || "SOLO"));
+  document.title = movie + " · Your MovieMatch ticket";
+  document.getElementById("ticket").hidden = false;
+
+  var label = "Now showing";
+  if (hasDate) {
+    var diff = Math.round((when - Date.now()) / 60000);
+    if (diff > 1 && diff < 24 * 60) label = "Showtime in " + (diff >= 60 ? Math.floor(diff / 60) + "h " + (diff % 60) + "m" : diff + " min");
+    else if (diff <= -24 * 60) label = "Screened " + when.toLocaleDateString([], { month: "long", day: "numeric", year: "numeric" });
+  }
+  set("when", label);
+  document.getElementById("extra").hidden = false;
+  document.getElementById("get").textContent = "Pick the next one with MovieMatch";
+})();
+</script>
+</body>
+</html>
